@@ -1,0 +1,114 @@
+/* ===== Header ===== */
+.dest-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #ff6f91, #ff9671, #ffc75f);
+  padding: 18px 20px;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.dest-header .logo {
+  width: 50pxx;
+  height: 50px;
+}
+
+.dest-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Section Title ===== */
+.dest-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fafafa;
+}
+
+.dest-section h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff6f91;
+  margin-bottom: 10px;
+}
+
+.dest-section p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* ===== Cards Grid ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* ===== Single Card ===== */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+}
+
+/* Card Image */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* Card Title */
+.card h3 {
+  font-size: 1.3rem;
+  color: #6a11cb;
+  margin: 8px 0;
+}
+
+.card .icon {
+  font-size: 1.4rem;
+  margin-left: 5px;
+}
+
+/* Card Description */
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+/* ===== Button Styling (Optional) ===== */
+.card button {
+  background: linear-gradient(135deg, #ff6f91, #ff9671);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  transform: scale(1.05);
+}

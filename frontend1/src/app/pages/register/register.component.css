@@ -1,0 +1,100 @@
+/* ===== Page Background ===== */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Form Card ===== */
+.auth-form {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  animation: slideIn 1s ease;
+}
+
+/* ===== Title ===== */
+.form-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #ff6f91;
+  margin-bottom: 20px;
+}
+
+/* ===== Labels and Inputs ===== */
+.auth-form label {
+  font-weight: 500;
+  margin: 10px 0 5px;
+  display: block;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.auth-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  width: 100%;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.auth-form input:focus {
+  border-color: #ff6f91;
+  box-shadow: 0 0 8px rgba(255, 111, 145, 0.3);
+  outline: none;
+}
+
+/* ===== Button ===== */
+.register-btn {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff6f91, #ff9671);
+}
+
+/* ===== Login Link ===== */
+.login-link {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.login-link a {
+  color: #6a11cb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Animation ===== */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

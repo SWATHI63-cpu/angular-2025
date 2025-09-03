@@ -1,0 +1,14 @@
+<div class="routes-container">
+  <h2 class="routes-title">🌍 Popular Travel Routes ✨</h2>
+  <p class="routes-subtitle">Plan your journey with style 💖</p>
+
+  <div class="routes-grid">
+    <div class="route-card" *ngFor="let route of routes">
+      <div class="route-transport">{{ route.transport }}</div>
+      <h3 class="route-name">{{ route.from }} → {{ route.to }}</h3>
+      <p class="route-time">⏱️ {{ route.time }}</p>
+      <p class="route-desc">{{ route.desc }}</p>
+      <button class="explore-btn">✨ Explore ✨</button>
+    </div>
+  </div>
+</div>

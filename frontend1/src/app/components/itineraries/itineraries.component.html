@@ -1,0 +1,24 @@
+<div class="itineraries-container">
+  <h2 class="page-title">✈️ Cute Travel Itineraries 💖</h2>
+
+  <div class="itinerary-card" *ngFor="let itinerary of itineraries">
+    <!-- Header -->
+    <div class="itinerary-header" (click)="itinerary.expanded = !itinerary.expanded">
+      <span class="route">🗺️ {{ itinerary.route }}</span>
+      <span class="toggle">
+        {{ itinerary.expanded ? "💫" : "✨" }}
+      </span>
+    </div>
+
+    <!-- Expanded Days -->
+    <div class="itinerary-body" *ngIf="itinerary.expanded">
+      <ul class="day-list">
+        <li *ngFor="let day of itinerary.days">
+          <span class="day-icon">🌸</span>
+          <span class="day-label">Day {{ day.day }}</span>
+          <span class="plan">— {{ day.plan }}</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

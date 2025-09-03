@@ -1,0 +1,130 @@
+/* ============================
+   🎨 Chatbot Styling
+   ============================ */
+.chatbot-container {
+  width: 400px;
+  height: 550px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  margin: auto;
+  margin-top: 50px;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.chatbot-header {
+  background: linear-gradient(135deg, #6a11cb, #ff6f91);
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+  color: white;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.chatbot-icon {
+  font-size: 1.6rem;
+}
+
+/* Messages Section */
+.chatbot-messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f9f9f9;
+}
+
+/* Message Bubbles */
+.message {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 12px;
+}
+
+.message.bot {
+  justify-content: flex-start;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message p {
+  padding: 10px 14px;
+  border-radius: 15px;
+  max-width: 70%;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.message.bot p {
+  background: #e4e7ff;
+  color: #333;
+  border-radius: 15px 15px 15px 5px;
+}
+
+.message.user p {
+  background: #ff6f91;
+  color: white;
+  border-radius: 15px 15px 5px 15px;
+}
+
+/* Icons inside messages */
+.message .icon {
+  font-size: 1.4rem;
+  margin: 0 8px;
+}
+
+/* Input Section */
+.chatbot-input {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-top: 2px solid #eee;
+  background: #fff;
+  border-radius: 0 0 20px 20px;
+}
+
+.chatbot-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background: #f0f0f0;
+  font-size: 0.95rem;
+}
+
+.chatbot-input button {
+  background: linear-gradient(135deg, #ff6f91, #6a11cb);
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  padding: 10px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.chatbot-input button:hover {
+  transform: scale(1.1);
+}
+
+.send-icon {
+  font-size: 1.3rem;
+}
